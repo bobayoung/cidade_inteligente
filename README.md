@@ -1,3 +1,11 @@
+## My involvement (Michael Young / @bobayoung)
+
+I worked on this Master's distributed systems team project with the original team. This fork showcases the project on my GitHub profile; original repository: [Maurycio-Kemesson/cidade_inteligente](https://github.com/Maurycio-Kemesson/cidade_inteligente).
+
+**Project:** Smart City simulation with sensors, actuators and a central Gateway, built with TCP/UDP sockets, UDP multicast discovery, Protocol Buffers, gRPC, RabbitMQ, SQLite/SQLAlchemy, Python, Node.js and Flutter.
+
+---
+
 # 🌐 Cidade Inteligente - Sistemas Distribuídos com Sockets
 Este projeto simula uma Cidade Inteligente composta por sensores, atuadores e clientes, todos interconectados por meio de um Gateway central. O objetivo é fornecer uma base prática para o estudo de sistemas distribuídos e redes de comunicação.
 
